@@ -1,0 +1,3 @@
+-- Sajja · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+-- mydesignnexus
+CREATE TABLE IF NOT EXISTS `sajja_fixes` (`id` varchar(64) NOT NULL, `org_id` varchar(64) NOT NULL, `product_id` varchar(64) NOT NULL, `field` varchar(80) NOT NULL, `before_value` text NULL, `after_value` text NOT NULL, `source` varchar(40) NOT NULL, `status` varchar(32) NOT NULL DEFAULT 'draft', `approved_by` varchar(64) NULL, `batch_id` varchar(64) NULL, `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP, `updated_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP, PRIMARY KEY (`id`), KEY `sajja_fixes_product_idx` (`product_id`), KEY `sajja_fixes_org_idx` (`org_id`), KEY `sajja_fixes_batch_idx` (`batch_id`));

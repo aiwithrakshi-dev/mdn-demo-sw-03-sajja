@@ -1,0 +1,3 @@
+-- Sajja · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+-- mydesignnexus
+CREATE TABLE IF NOT EXISTS `sajja_suggestions` (`id` varchar(64) NOT NULL, `org_id` varchar(64) NOT NULL, `product_id` varchar(64) NOT NULL, `field` varchar(80) NOT NULL, `value` varchar(500) NOT NULL, `source` varchar(40) NOT NULL, `confidence` int NOT NULL, `evidence` text NOT NULL, `status` enum('suggested','accepted','rejected') NOT NULL DEFAULT 'suggested', `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP, `updated_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP, PRIMARY KEY (`id`), KEY `sajja_suggestions_product_idx` (`product_id`), KEY `sajja_suggestions_org_idx` (`org_id`));

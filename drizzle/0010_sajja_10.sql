@@ -1,0 +1,3 @@
+-- Sajja · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+-- mydesignnexus
+CREATE TABLE IF NOT EXISTS `sajja_variants` (`id` varchar(64) NOT NULL, `org_id` varchar(64) NOT NULL, `product_id` varchar(64) NOT NULL, `sku` varchar(120) NOT NULL, `gtin` varchar(32) NULL, `mpn` varchar(120) NULL, `options` json NOT NULL, `price` int NULL, `stock` int NOT NULL DEFAULT 0, `image` varchar(1000) NULL, `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP, `updated_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP, PRIMARY KEY (`id`), UNIQUE KEY `sajja_variants_sku_unique` (`org_id`,`sku`), KEY `sajja_variants_product_idx` (`product_id`), KEY `sajja_variants_org_idx` (`org_id`));

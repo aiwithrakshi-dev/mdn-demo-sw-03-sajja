@@ -1,0 +1,44 @@
+[
+  {
+    "path": "/manus-storage/public/sajja-personal-demo-1080p_cea9472a.mp4",
+    "status": 206,
+    "content_type": "video/mp4",
+    "content_range": "bytes 0-1023/7912356",
+    "bytes": 1024
+  },
+  {
+    "path": "/manus-storage/public/sajja-personal-demo-720p_681e5ef6.mp4",
+    "status": 206,
+    "content_type": "video/mp4",
+    "content_range": "bytes 0-1023/5264069",
+    "bytes": 1024
+  },
+  {
+    "path": "/manus-storage/public/sajja-personal-demo-1080p_3f4d57c8.webm",
+    "status": 206,
+    "content_type": "video/webm",
+    "content_range": "bytes 0-1023/8784161",
+    "bytes": 1024
+  },
+  {
+    "path": "/manus-storage/public/poster_cf49faa9.webp",
+    "status": 206,
+    "content_type": "image/webp",
+    "content_range": "bytes 0-1023/78908",
+    "bytes": 1024
+  },
+  {
+    "path": "/manus-storage/public/captions.en_9566a7d5.vtt",
+    "status": 206,
+    "content_type": "text/vtt; charset=utf-8",
+    "content_range": "bytes 0-1023/3126",
+    "bytes": 1024
+  },
+  {
+    "path": "/manus-storage/public/chapters_f2f0b23c.vtt",
+    "status": 206,
+    "content_type": "text/vtt; charset=utf-8",
+    "content_range": "bytes 0-465/466",
+    "bytes": 466
+  }
+]

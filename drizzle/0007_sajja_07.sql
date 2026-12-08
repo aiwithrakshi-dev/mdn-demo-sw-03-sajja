@@ -1,0 +1,3 @@
+-- Sajja · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+-- mydesignnexus
+CREATE TABLE IF NOT EXISTS `sajja_stores` (`id` varchar(64) NOT NULL, `org_id` varchar(64) NOT NULL, `name` varchar(255) NOT NULL, `platform` enum('shopify','woocommerce','other') NOT NULL, `storefront_url` varchar(500) NULL, `location` varchar(255) NOT NULL, `currency` varchar(8) NOT NULL DEFAULT 'INR', `connection` varchar(32) NOT NULL DEFAULT 'csv', `default_policies` json NOT NULL, `deleted_at` datetime NULL, `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP, `updated_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP, PRIMARY KEY (`id`), KEY `sajja_stores_org_idx` (`org_id`));

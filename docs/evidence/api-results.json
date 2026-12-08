@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-04T06:58:45.602Z",
+  "scope": "Implemented API smoke contracts only. Not full Section 16 coverage.",
+  "rows": [
+    {
+      "name": "Unauthenticated private products",
+      "actual": 401,
+      "expected": 401,
+      "pass": true
+    },
+    {
+      "name": "owner@nandi.demo login",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "owner@nandi.demo session",
+      "actual": "owner@nandi.demo",
+      "expected": "owner@nandi.demo",
+      "pass": true
+    },
+    {
+      "name": "editor@nandi.demo login",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "editor@nandi.demo session",
+      "actual": "editor@nandi.demo",
+      "expected": "editor@nandi.demo",
+      "pass": true
+    },
+    {
+      "name": "compliance@nandi.demo login",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "compliance@nandi.demo session",
+      "actual": "compliance@nandi.demo",
+      "expected": "compliance@nandi.demo",
+      "pass": true
+    },
+    {
+      "name": "viewer@nandi.demo login",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "viewer@nandi.demo session",
+      "actual": "viewer@nandi.demo",
+      "expected": "viewer@nandi.demo",
+      "pass": true
+    },
+    {
+      "name": "owner@hampi.demo login",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "owner@hampi.demo session",
+      "actual": "owner@hampi.demo",
+      "expected": "owner@hampi.demo",
+      "pass": true
+    },
+    {
+      "name": "admin@sajja.demo login",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "admin@sajja.demo session",
+      "actual": "admin@sajja.demo",
+      "expected": "admin@sajja.demo",
+      "pass": true
+    },
+    {
+      "name": "Agency sees 2 stores",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "Store owner sees 1 store",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "Cross-tenant store query",
+      "actual": 404,
+      "expected": 404,
+      "pass": true
+    },
+    {
+      "name": "Products available",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "Cross-tenant product detail",
+      "actual": 404,
+      "expected": 404,
+      "pass": true
+    },
+    {
+      "name": "Viewer cannot edit",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "name": "Editor cannot approve price",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "name": "Editor cannot accept declarations",
+      "actual": 403,
+      "expected": 403,
+      "pass": true
+    },
+    {
+      "name": "Bulk rejects unapproved field",
+      "actual": 400,
+      "expected": 400,
+      "pass": true
+    },
+    {
+      "name": "Bulk refuses cross-tenant IDs",
+      "actual": 404,
+      "expected": 404,
+      "pass": true
+    },
+    {
+      "name": "Bulk saves",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "Bulk persists through API reread",
+      "actual": "audit-fixture",
+      "expected": "audit-fixture",
+      "pass": true
+    },
+    {
+      "name": "Bulk undo",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "Undo restores original",
+      "actual": "pure cotton",
+      "expected": "pure cotton",
+      "pass": true
+    },
+    {
+      "name": "Empty human declaration rejected",
+      "actual": 400,
+      "expected": 400,
+      "pass": true
+    }
+  ],
+  "failed": 0
+}

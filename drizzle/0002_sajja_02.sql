@@ -1,0 +1,3 @@
+-- Sajja · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+-- mydesignnexus
+CREATE TABLE IF NOT EXISTS `sajja_users` (`id` varchar(64) NOT NULL, `email` varchar(320) NOT NULL, `name` varchar(255) NOT NULL, `password_hash` varchar(255) NOT NULL, `role` enum('platform_admin','owner','catalog_editor','compliance_reviewer','viewer') NOT NULL, `failed_logins` int NOT NULL DEFAULT 0, `locked_until` datetime NULL, `theme` enum('light','dark','system') NOT NULL DEFAULT 'light', `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP, `updated_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP, PRIMARY KEY (`id`), UNIQUE KEY `sajja_users_email_unique` (`email`));

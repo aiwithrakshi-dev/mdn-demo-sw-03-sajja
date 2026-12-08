@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-04T06:58:12.126Z",
+  "scope": "One owner session, store scope and existing product readback across one managed server restart. Not every workflow or all downloads.",
+  "pass": true,
+  "before": {
+    "email": "owner@nandi.demo",
+    "storeIds": [
+      "store_nandi_hampi",
+      "store_nandi_malnad"
+    ],
+    "product": {
+      "id": "store_nandi_hampi_00000",
+      "title": "Hampi Handloom Kurta indigo pure cotton",
+      "material": "pure cotton",
+      "score": 90
+    }
+  },
+  "after": {
+    "email": "owner@nandi.demo",
+    "storeIds": [
+      "store_nandi_hampi",
+      "store_nandi_malnad"
+    ],
+    "product": {
+      "id": "store_nandi_hampi_00000",
+      "title": "Hampi Handloom Kurta indigo pure cotton",
+      "material": "pure cotton",
+      "score": 90
+    }
+  }
+}

@@ -1,0 +1,3 @@
+-- Sajja · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+-- mydesignnexus
+CREATE TABLE IF NOT EXISTS `sajja_jobs` (`id` varchar(64) NOT NULL, `org_id` varchar(64) NULL, `kind` varchar(80) NOT NULL, `payload` json NOT NULL, `status` varchar(24) NOT NULL DEFAULT 'queued', `attempts` int NOT NULL DEFAULT 0, `available_at` datetime NOT NULL, `locked_at` datetime NULL, `finished_at` datetime NULL, `error` text NULL, `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP, `updated_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP, PRIMARY KEY (`id`), KEY `sajja_jobs_org_idx` (`org_id`), KEY `sajja_jobs_status_idx` (`status`));

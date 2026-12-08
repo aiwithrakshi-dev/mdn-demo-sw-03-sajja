@@ -1,0 +1,3 @@
+-- Sajja · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+-- mydesignnexus
+CREATE TABLE IF NOT EXISTS `sajja_memberships` (`id` varchar(64) NOT NULL, `user_id` varchar(64) NOT NULL, `org_id` varchar(64) NOT NULL, `role` enum('platform_admin','owner','catalog_editor','compliance_reviewer','viewer') NOT NULL, `store_ids` json NOT NULL, `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP, `updated_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP, PRIMARY KEY (`id`), UNIQUE KEY `sajja_memberships_user_org_unique` (`user_id`,`org_id`), KEY `sajja_memberships_org_idx` (`org_id`), KEY `sajja_memberships_user_idx` (`user_id`));
